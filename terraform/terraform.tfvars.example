@@ -1,0 +1,14 @@
+# terraform.tfvars.example
+# ──────────────────────────────────────────────────────────────────────────────
+# Copy this file and rename it to terraform.tfvars
+# Fill in your own values before running terraform apply
+# NEVER commit terraform.tfvars to Git — it is in .gitignore
+# ──────────────────────────────────────────────────────────────────────────────
+
+resource_group_name   = "rg-deeksh-portfolio"
+location              = "Central India"
+acr_name              = "deekshportfolioacr"
+docker_image_name     = "portfolio-app"
+app_service_plan_name = "asp-deeksh-portfolio"
+web_app_name          = "deeksh-portfolio-webapp"
+sku_name              = "B1"
